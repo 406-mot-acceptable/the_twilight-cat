@@ -1,0 +1,102 @@
+/* ═══════════════════════════════════════════════════════════════
+   TWILIGHT CAT - "Vending Machine" Wofi Theme
+   The application launcher as a vending machine interface!
+   ═══════════════════════════════════════════════════════════════ */
+
+* {
+    font-family: "Hack", "JetBrainsMono Nerd Font", monospace;
+    font-size: 14px;
+}
+
+/* Main window - Vending machine frame */
+window {
+    background-color: rgba(21, 32, 49, 0.95);  /* Deep navy with slight transparency */
+    border: 3px solid #f4b840;  /* Amber glow border */
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(244, 164, 96, 0.4);
+}
+
+/* Search box - Like the coin/card slot */
+#input {
+    margin: 10px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 2px solid #246FC2;  /* Sky blue border */
+    background-color: rgba(34, 49, 71, 0.9);  /* Dusk navy */
+    color: #e8e6e3;  /* Soft white */
+    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+#input:focus {
+    border-color: #f4b840;  /* Amber when active */
+    box-shadow: 0 0 12px rgba(244, 164, 96, 0.5);
+}
+
+/* Inner container */
+#inner-box {
+    background-color: transparent;
+    padding: 5px;
+}
+
+/* Outer container - Vending machine interior */
+#outer-box {
+    margin: 5px;
+    padding: 10px;
+    background-color: rgba(34, 49, 71, 0.6);  /* Semi-transparent */
+    border-radius: 8px;
+}
+
+/* Scrollbar */
+#scroll {
+    margin: 5px;
+}
+
+/* Text labels */
+#text {
+    padding: 8px 12px;
+    color: #e8e6e3;  /* Soft white */
+    font-weight: 500;
+}
+
+/* Entry items - Like vending machine products */
+#entry {
+    padding: 4px;
+    border-radius: 6px;
+    margin: 2px 0;
+    transition: all 0.2s ease;
+}
+
+/* Alternating rows - vending machine grid */
+#entry:nth-child(even) {
+    background-color: rgba(34, 49, 71, 0.5);  /* Dusk navy */
+}
+
+#entry:nth-child(odd) {
+    background-color: rgba(21, 32, 49, 0.3);  /* Deep navy */
+}
+
+/* Selected item - GLOWING like selected product */
+#entry:selected {
+    background: linear-gradient(135deg, #f4b840 0%, #AF8A7F 100%);  /* Amber glow! */
+    color: #152031;  /* Dark text on bright background */
+    border: 2px solid #ffc080;
+    box-shadow: 0 0 16px rgba(244, 164, 96, 0.6);
+}
+
+#text:selected {
+    background: transparent;
+    color: #152031;  /* Dark text */
+    font-weight: 700;
+}
+
+/* Hover effect - LED indicator */
+#entry:hover {
+    background-color: rgba(36, 111, 194, 0.3);  /* Sky blue hint */
+    border-left: 3px solid #246FC2;
+}
+
+/* Image icons */
+#img {
+    margin-right: 8px;
+    padding: 2px;
+}

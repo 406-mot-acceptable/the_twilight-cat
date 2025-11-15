@@ -1,0 +1,179 @@
+[env]
+TERM = "xterm-256color"
+WINIT_X11_SCALE_FACTOR = "1"
+
+[window]
+dynamic_padding = true
+decorations = "full"
+title = "Alacritty@CachyOS"
+opacity = 0.75
+decorations_theme_variant = "Dark"
+
+[window.padding]
+x = 8
+y = 8
+
+[window.dimensions]
+columns = 100
+lines = 30
+
+[window.class]
+instance = "Alacritty"
+general = "Alacritty"
+
+[scrolling]
+history = 10000
+multiplier = 3
+
+[colors]
+draw_bold_text_with_bright_colors = true
+
+# Twilight Cat "Vending Machine Lofi" Theme
+# Black cat with golden eyes! 🐱
+# Made by MoTTY
+[colors.primary]
+background = "0x1e1e1e"  # Darker charcoal (true black cat!)
+foreground = "0xe8e6e3"  # Soft white
+
+[colors.normal]
+black = "0x223147"      # Dusk navy
+red = "0xff6b6b"        # Soft red
+green = "0x5A74AE"      # Soft blue
+yellow = "0xf4b840"     # Golden amber!
+blue = "0x246FC2"       # Sky blue
+magenta = "0x9A7697"    # Twilight purple
+cyan = "0x5A74AE"       # Soft blue
+white = "0xe8e6e3"      # Soft white
+
+[colors.bright]
+black = "0x2a3a52"      # Lighter navy
+red = "0xff8787"        # Brighter red
+green = "0x7a94ce"      # Brighter soft blue
+yellow = "0xffc840"     # Bright golden amber
+blue = "0x4691e2"       # Brighter sky
+magenta = "0xba96b7"    # Brighter purple
+cyan = "0x7a94ce"       # Brighter soft blue
+white = "0xffffff"      # Pure white
+
+[font]
+size = 12
+
+[font.normal]
+family = "monospace"
+style = "Regular"
+
+[font.bold]
+family = "monospace"
+style = "Bold"
+
+[font.italic]
+family = "monospace"
+style = "Italic"
+
+[font.bold_italic]
+family = "monospace"
+style = "Bold Italic"
+
+[selection]
+semantic_escape_chars = ",│`|:\"' ()[]{}<>\t"
+save_to_clipboard = true
+
+[cursor]
+style = "Underline"
+vi_mode_style = "None"
+unfocused_hollow = true
+thickness = 0.15
+
+[cursor.style]
+shape = "Underline"
+blinking = "On"
+
+[colors.cursor]
+cursor = "0xf4b840"  # Golden amber cursor!
+text = "0x152031"
+
+[mouse]
+hide_when_typing = true
+
+[[mouse.bindings]]
+mouse = "Middle"
+action = "PasteSelection"
+
+[keyboard]
+[[keyboard.bindings]]
+key = "Paste"
+action = "Paste"
+
+[[keyboard.bindings]]
+key = "Copy"
+action = "Copy"
+
+[[keyboard.bindings]]
+key = "L"
+mods = "Control"
+action = "ClearLogNotice"
+
+[[keyboard.bindings]]
+key = "L"
+mods = "Control"
+mode = "~Vi"
+chars = "\f"
+
+[[keyboard.bindings]]
+key = "PageUp"
+mods = "Shift"
+mode = "~Alt"
+action = "ScrollPageUp"
+
+[[keyboard.bindings]]
+key = "PageDown"
+mods = "Shift"
+mode = "~Alt"
+action = "ScrollPageDown"
+
+[[keyboard.bindings]]
+key = "Home"
+mods = "Shift"
+mode = "~Alt"
+action = "ScrollToTop"
+
+[[keyboard.bindings]]
+key = "End"
+mods = "Shift"
+mode = "~Alt"
+action = "ScrollToBottom"
+
+[[keyboard.bindings]]
+key = "V"
+mods = "Control|Shift"
+action = "Paste"
+
+[[keyboard.bindings]]
+key = "C"
+mods = "Control|Shift"
+action = "Copy"
+
+[[keyboard.bindings]]
+key = "F"
+mods = "Control|Shift"
+action = "SearchForward"
+
+[[keyboard.bindings]]
+key = "B"
+mods = "Control|Shift"
+action = "SearchBackward"
+
+[[keyboard.bindings]]
+key = "C"
+mods = "Control|Shift"
+mode = "Vi"
+action = "ClearSelection"
+
+[[keyboard.bindings]]
+key = "Key0"
+mods = "Control"
+action = "ResetFontSize"
+
+[general]
+live_config_reload = true
+working_directory = "None"

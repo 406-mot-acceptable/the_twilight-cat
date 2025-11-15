@@ -1,0 +1,48 @@
+# ═══════════════════════════════════════════════════════════════
+#  TWILIGHT CAT - "After Dark Vending Machine" Swaylock
+#  The machine is still glowing at night...
+# ═══════════════════════════════════════════════════════════════
+
+ignore-empty-password
+disable-caps-lock-text
+font=Fira Sans
+
+screenshots
+effect-blur=10x6
+effect-vignette=0.6:0.6
+grace=2
+fade-in=0.5
+
+indicator
+indicator-radius=130
+indicator-thickness=22
+clock
+timestr=%I:%M %p
+datestr=%A, %d %B
+
+# Twilight Cat Colors
+ring-color=f4a460        # Vending amber ring (glowing!)
+key-hl-color=ffc080      # Bright amber key highlight
+line-color=9A7697        # Twilight purple separator
+separator-color=152031   # Deep navy
+inside-color=15203188    # Transparent deep navy
+bs-hl-color=246FC2       # Sky blue backspace
+layout-bg-color=152031   # Deep navy
+layout-border-color=f4a460  # Amber border
+layout-text-color=e8e6e3    # Soft white
+text-color=e8e6e3           # Soft white
+
+# Wrong password state
+inside-wrong-color=ff6b6b44
+ring-wrong-color=ff6b6b
+text-wrong-color=ff6b6b
+
+# Verifying state
+inside-ver-color=246FC244
+ring-ver-color=246FC2
+text-ver-color=246FC2
+
+# Cleared state
+inside-clear-color=5A74AE44
+ring-clear-color=5A74AE
+text-clear-color=5A74AE

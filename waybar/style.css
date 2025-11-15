@@ -1,0 +1,289 @@
+/* ═══════════════════════════════════════════════════════════════
+   TWILIGHT CAT - "Vending Machine Lofi" Waybar Theme
+   Inspired by: Black cat at bus stop at dusk with glowing vending machine
+   ═══════════════════════════════════════════════════════════════ */
+
+* {
+    font-family: "JetBrainsMono Nerd Font", "Fira Code", "Font Awesome 6 Free", monospace;
+    font-size: 13px;
+    font-weight: 600;
+    min-height: 0;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Twilight Cat Palette */
+@define-color deepnavy #152031;
+@define-color dusknavy #223147;
+@define-color skyblue #246FC2;
+@define-color softblue #5A74AE;
+@define-color vendingamber #f4b840;
+@define-color twilightpurple #9A7697;
+@define-color warmlight #AF8A7F;
+@define-color softwhite #e8e6e3;
+
+/* ═══════════════════════════════════════════════════════════════
+   MAIN BAR - Transparent to see the cat!
+   ═══════════════════════════════════════════════════════════════ */
+window#waybar {
+    background: transparent;
+    color: @softwhite;
+}
+
+#waybar {
+    background: rgba(21, 32, 49, 0.65);  /* See the cat moving! */
+    border-radius: 12px;
+    border-bottom: 2px solid @vendingamber;  /* Cleaner bottom glow */
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   WORKSPACES - Vending Machine Buttons
+   ═══════════════════════════════════════════════════════════════ */
+#workspaces {
+    padding: 0 8px;
+}
+
+#workspaces button {
+    padding: 2px 6px;
+    margin: 2px 1px;
+    background: @dusknavy;
+    color: @softblue;
+    border: 2px solid @dusknavy;
+    border-radius: 8px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#workspaces button.active {
+    background: linear-gradient(135deg, @vendingamber 0%, @warmlight 100%);
+    color: @deepnavy;
+    border-color: @vendingamber;
+    box-shadow: 0 0 20px rgba(244, 164, 96, 0.6);
+}
+
+#workspaces button.urgent {
+    background: linear-gradient(135deg, #ff6b6b 0%, @vendingamber 100%);
+    color: @deepnavy;
+    border-color: #ff6b6b;
+    box-shadow: 0 0 20px rgba(255, 107, 107, 0.6);
+}
+
+#workspaces button:hover {
+    background: @skyblue;
+    color: @softwhite;
+    border-color: @skyblue;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   WINDOW TITLE
+   ═══════════════════════════════════════════════════════════════ */
+#window {
+    padding: 4px 16px;
+    margin: 4px 8px;
+    background: rgba(34, 49, 71, 0.7);
+    color: #da70d6;  /* Twilight orchid - neon pink/purple! */
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+#window:hover {
+    background: rgba(218, 112, 214, 0.2);
+    color: @vendingamber;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   MEDIA PLAYER
+   ═══════════════════════════════════════════════════════════════ */
+#custom-media {
+    padding: 4px 16px;
+    margin: 4px 8px;
+    background: linear-gradient(135deg, rgba(154, 118, 151, 0.3) 0%, rgba(90, 116, 174, 0.3) 100%);
+    color: @twilightpurple;
+    border: 2px solid @twilightpurple;
+    border-radius: 8px;
+    font-style: italic;
+}
+
+#custom-media:hover {
+    background: linear-gradient(135deg, rgba(154, 118, 151, 0.5) 0%, rgba(90, 116, 174, 0.5) 100%);
+    box-shadow: 0 0 16px rgba(154, 118, 151, 0.5);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   CLOCK - Digital Display
+   ═══════════════════════════════════════════════════════════════ */
+#clock {
+    padding: 4px 20px;
+    margin: 4px 12px;
+    background: linear-gradient(135deg, @dusknavy 0%, @deepnavy 100%);
+    color: @vendingamber;
+    border: 2px solid @vendingamber;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 16px rgba(244, 164, 96, 0.3);
+}
+
+#clock:hover {
+    background: linear-gradient(135deg, @vendingamber 0%, @warmlight 100%);
+    color: @deepnavy;
+    box-shadow: 0 4px 24px rgba(244, 164, 96, 0.6);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   NETWORK STATUS - LED Display
+   ═══════════════════════════════════════════════════════════════ */
+#custom-network-status {
+    padding: 3px 14px;
+    margin: 4px 6px;
+    background: linear-gradient(135deg, rgba(21, 32, 49, 0.95) 0%, rgba(34, 49, 71, 0.95) 100%);
+    color: @skyblue;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    font-weight: 900;
+    font-size: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#custom-network-status:hover {
+    background: linear-gradient(135deg, rgba(34, 49, 71, 1) 0%, rgba(42, 57, 81, 1) 100%);
+    border-color: @skyblue;
+    box-shadow: 0 4px 20px rgba(36, 111, 194, 0.5);
+}
+
+#custom-network-status.warp-active {
+    border-color: @vendingamber;
+    color: @vendingamber;
+    box-shadow: 0 2px 16px rgba(244, 164, 96, 0.4);
+}
+
+#custom-network-status.warp-inactive {
+    border-color: @twilightpurple;
+    color: @twilightpurple;
+    box-shadow: 0 2px 16px rgba(154, 118, 151, 0.4);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   CAT PET - Made by MoTTY 🐱
+   ═══════════════════════════════════════════════════════════════ */
+#custom-cat-pet {
+    padding: 2px 8px;
+    margin: 4px 6px;
+    font-size: 18px;
+    background: transparent;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+#custom-cat-pet:hover {
+    font-size: 22px;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   RIGHT MODULES - System indicators
+   ═══════════════════════════════════════════════════════════════ */
+#pulseaudio,
+#cpu,
+#memory,
+#tray,
+#custom-power {
+    padding: 4px 12px;
+    margin: 4px 4px;
+    background: rgba(34, 49, 71, 0.7);
+    border: 2px solid transparent;
+    border-radius: 8px;
+    color: @softwhite;
+}
+
+/* AUDIO - Amber glow */
+#pulseaudio {
+    color: @vendingamber;
+    border-color: @vendingamber;
+}
+
+#pulseaudio:hover {
+    background: linear-gradient(135deg, rgba(244, 164, 96, 0.2) 0%, rgba(244, 164, 96, 0.3) 100%);
+    box-shadow: 0 0 16px rgba(244, 164, 96, 0.5);
+}
+
+#pulseaudio.muted {
+    color: #ff6b6b;
+    border-color: #ff6b6b;
+}
+
+/* CPU - Sky blue */
+#cpu {
+    color: @skyblue;
+    border-color: @skyblue;
+}
+
+#cpu:hover {
+    background: linear-gradient(135deg, rgba(36, 111, 194, 0.2) 0%, rgba(36, 111, 194, 0.3) 100%);
+    box-shadow: 0 0 16px rgba(36, 111, 194, 0.5);
+}
+
+/* MEMORY - Purple twilight */
+#memory {
+    color: @twilightpurple;
+    border-color: @twilightpurple;
+}
+
+#memory:hover {
+    background: linear-gradient(135deg, rgba(154, 118, 151, 0.2) 0%, rgba(154, 118, 151, 0.3) 100%);
+    box-shadow: 0 0 16px rgba(154, 118, 151, 0.5);
+}
+
+/* TRAY */
+#tray {
+    background: rgba(34, 49, 71, 0.8);
+    border-color: @dusknavy;
+}
+
+#tray:hover {
+    background: linear-gradient(135deg, @dusknavy 0%, @softblue 100%);
+    box-shadow: 0 0 16px rgba(90, 116, 174, 0.4);
+}
+
+#tray menu {
+    background: @deepnavy;
+    border: 2px solid @skyblue;
+    border-radius: 8px;
+}
+
+/* POWER BUTTON - Danger glow */
+#custom-power {
+    color: #ff6b6b;
+    border-color: #ff6b6b;
+    font-size: 16px;
+    padding: 4px 10px;
+}
+
+#custom-power:hover {
+    background: linear-gradient(135deg, rgba(255, 107, 107, 0.3) 0%, rgba(255, 107, 107, 0.5) 100%);
+    box-shadow: 0 0 20px rgba(255, 107, 107, 0.6);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   TOOLTIPS
+   ═══════════════════════════════════════════════════════════════ */
+tooltip {
+    background: @deepnavy;
+    border: 2px solid @vendingamber;
+    border-radius: 8px;
+    padding: 10px;
+    color: @softwhite;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+}
+
+tooltip label {
+    color: @softwhite;
+    font-weight: 500;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   SMOOTH TRANSITIONS
+   ═══════════════════════════════════════════════════════════════ */
+* {
+    transition-property: background-color, color, border-color, box-shadow;
+}

@@ -1,0 +1,36 @@
+# ═══════════════════════════════════════════════════════════════
+#  TWILIGHT CAT - "Receipt Printer" Mako Notifications
+#  Like receipts from a vending machine!
+# ═══════════════════════════════════════════════════════════════
+
+max-visible=10
+layer=overlay
+font=Hack 10
+background-color=#e8e6e3dd
+text-color=#152031
+border-color=#f4b840
+border-size=3
+border-radius=6
+max-icon-size=48
+default-timeout=8000
+anchor=top-right
+margin=20
+padding=12
+
+# Grouping
+group-by=app-name
+
+# Urgency levels
+[urgency=low]
+border-color=#5A74AE
+background-color=#e8e6e3ee
+
+[urgency=normal]
+border-color=#f4b840
+background-color=#e8e6e3dd
+
+[urgency=critical]
+border-color=#ff6b6b
+background-color=#ffd7d7
+text-color=#8b0000
+default-timeout=0

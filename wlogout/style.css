@@ -1,0 +1,106 @@
+/* ═══════════════════════════════════════════════════════════════
+   TWILIGHT CAT - "Vending Machine Power Options" Wlogout
+   Select your power state like choosing from a vending machine!
+   ═══════════════════════════════════════════════════════════════ */
+
+* {
+	background-image: none;
+	box-shadow: none;
+}
+
+window {
+	background-color: rgba(21, 32, 49, 0.85);  /* Deep navy with transparency */
+	backdrop-filter: blur(20px);
+}
+
+button {
+    border-radius: 12px;
+    border-color: #246FC2;  /* Sky blue */
+	text-decoration-color: #e8e6e3;  /* Soft white */
+    color: #e8e6e3;  /* Soft white */
+	background-color: rgba(34, 49, 71, 0.7);  /* Dusk navy */
+	border-style: solid;
+	border-width: 2px;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 30%;
+	margin: 10px;
+	transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+button:focus, button:active {
+	background-color: #f4b840;  /* VENDING AMBER GLOW! */
+	background-size: 35%;
+	border-color: #ffc080;  /* Bright amber */
+	color: #152031;  /* Dark text */
+	outline-style: none;
+	box-shadow: 0 0 30px rgba(244, 164, 96, 0.7);
+}
+
+button:hover {
+	background-color: rgba(36, 111, 194, 0.4);  /* Sky blue hover */
+	background-size: 35%;
+	border-color: #f4b840;  /* Amber border */
+	outline-style: none;
+	box-shadow: 0 0 20px rgba(36, 111, 194, 0.5);
+}
+
+#lock {
+    background-image: image(url("/usr/share/wlogout/icons/lock.png"), url("/usr/local/share/wlogout/icons/lock.png"));
+	border-color: #5A74AE;  /* Soft blue for lock */
+}
+
+#lock:hover {
+	border-color: #f4b840;
+	box-shadow: 0 0 20px rgba(90, 116, 174, 0.6);
+}
+
+#logout {
+    background-image: image(url("/usr/share/wlogout/icons/logout.png"), url("/usr/local/share/wlogout/icons/logout.png"));
+	border-color: #9A7697;  /* Purple for logout */
+}
+
+#logout:hover {
+	border-color: #f4b840;
+	box-shadow: 0 0 20px rgba(154, 118, 151, 0.6);
+}
+
+#suspend {
+    background-image: image(url("/usr/share/wlogout/icons/suspend.png"), url("/usr/local/share/wlogout/icons/suspend.png"));
+	border-color: #246FC2;  /* Sky blue for suspend */
+}
+
+#suspend:hover {
+	border-color: #f4b840;
+	box-shadow: 0 0 20px rgba(36, 111, 194, 0.6);
+}
+
+#hibernate {
+    background-image: image(url("/usr/share/wlogout/icons/hibernate.png"), url("/usr/local/share/wlogout/icons/hibernate.png"));
+	border-color: #5A74AE;  /* Soft blue for hibernate */
+}
+
+#hibernate:hover {
+	border-color: #f4b840;
+	box-shadow: 0 0 20px rgba(90, 116, 174, 0.6);
+}
+
+#shutdown {
+    background-image: image(url("/usr/share/wlogout/icons/shutdown.png"), url("/usr/local/share/wlogout/icons/shutdown.png"));
+	border-color: #ff6b6b;  /* Red for shutdown */
+}
+
+#shutdown:hover {
+	border-color: #ff8787;
+	box-shadow: 0 0 20px rgba(255, 107, 107, 0.8);
+}
+
+#reboot {
+    background-image: image(url("/usr/share/wlogout/icons/reboot.png"), url("/usr/local/share/wlogout/icons/reboot.png"));
+	border-color: #f4b840;  /* Amber for reboot */
+}
+
+#reboot:hover {
+	border-color: #ffc080;
+	box-shadow: 0 0 20px rgba(244, 164, 96, 0.8);
+}

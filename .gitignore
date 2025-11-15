@@ -1,0 +1,154 @@
+# Twilight Cat Theme - .gitignore
+# Made by MoTTY
+
+# ═══════════════════════════════════════════════════════════
+# General excludes - only include Twilight Cat themed files
+# ═══════════════════════════════════════════════════════════
+
+# Exclude everything by default
+*
+
+# Then explicitly include what we want
+
+# ═══════════════════════════════════════════════════════════
+# Documentation
+# ═══════════════════════════════════════════════════════════
+!.gitignore
+!README.md
+!COMPONENTS.md
+!COLORS.md
+!QUICKSTART.md
+!SCRIPTS.md
+!LICENSE
+
+# ═══════════════════════════════════════════════════════════
+# Hyprland Configuration
+# ═══════════════════════════════════════════════════════════
+!hypr/
+!hypr/hyprland.conf
+!hypr/config/
+!hypr/config/*.conf
+
+# ═══════════════════════════════════════════════════════════
+# Waybar Configuration
+# ═══════════════════════════════════════════════════════════
+!waybar/
+!waybar/config
+!waybar/style.css
+!waybar/*.sh
+
+# Exclude backup files
+waybar/*.backup
+waybar/*~
+
+# ═══════════════════════════════════════════════════════════
+# Terminal Configurations
+# ═══════════════════════════════════════════════════════════
+
+# Ghostty
+!ghostty/
+!ghostty/config
+
+# Alacritty
+!alacritty/
+!alacritty/alacritty.toml
+
+# ═══════════════════════════════════════════════════════════
+# Fastfetch Configuration
+# ═══════════════════════════════════════════════════════════
+!fastfetch/
+!fastfetch/config.jsonc
+!fastfetch/*.sh
+!fastfetch/cats/
+!fastfetch/cats/*.txt
+
+# ═══════════════════════════════════════════════════════════
+# Application Launchers & UI
+# ═══════════════════════════════════════════════════════════
+
+# Wofi
+!wofi/
+!wofi/config
+!wofi/style.css
+
+# ═══════════════════════════════════════════════════════════
+# System UI Components
+# ═══════════════════════════════════════════════════════════
+
+# Mako (Notifications)
+!mako/
+!mako/config
+
+# Swaylock (Screen Lock)
+!swaylock/
+!swaylock/config
+
+# Wlogout (Power Menu)
+!wlogout/
+!wlogout/layout
+!wlogout/style.css
+
+# ═══════════════════════════════════════════════════════════
+# Exclude - Never commit these
+# ═══════════════════════════════════════════════════════════
+
+# Git directory
+.git/
+
+# Cache and runtime files
+**/.cache/
+**/cache/
+**/*.cache
+**/*.log
+**/*.pid
+
+# Backup files
+**/*~
+**/*.backup
+**/*.bak
+**/*.old
+**/*.orig
+
+# Temporary files
+**/*.tmp
+**/*.swp
+**/*.swo
+**/tmp/
+
+# Personal/sensitive data
+**/*secret*
+**/*password*
+**/*credential*
+**/.env
+**/*.key
+**/*.pem
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.sublime-*
+
+# Compiled files
+**/*.pyc
+**/__pycache__/
+**/*.o
+**/*.so
+
+# Other config directories not part of theme
+!autostart/
+!Kvantum/
+!qt5ct/
+!qt6ct/
+!kde*/
+!plasma*/
+!dconf/
+!gtk-*/
+!xfce*/
+!pulse*/
+!systemd/
+# ... (exclude all other .config subdirs)

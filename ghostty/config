@@ -1,0 +1,80 @@
+# ═══════════════════════════════════════════════════════════════
+#  TWILIGHT CAT - "Vending Machine Lofi" Ghostty Theme
+#  Black cat with golden amber eyes! 🐱
+#  Made by MoTTY
+# ═══════════════════════════════════════════════════════════════
+
+# Font Configuration - EXACTLY like Alacritty
+font-family = monospace
+font-size = 12
+font-style = regular
+font-style-bold = bold
+font-style-italic = italic
+font-style-bold-italic = bold-italic
+
+# Window Configuration - Match Alacritty
+window-padding-x = 8
+window-padding-y = 8
+window-width = 100
+window-height = 30
+background-opacity = 0.75
+background-blur-radius = 20
+
+# Shell
+shell-integration = zsh
+command = /usr/bin/zsh
+
+# Scrollback - Match Alacritty
+scrollback-limit = 10000
+
+# Theme: Twilight Cat "Black Cat" Edition
+# Darker charcoal grey - true black cat!
+background = 1e1e1e
+foreground = e8e6e3
+
+# Cursor - Golden amber eyes!
+cursor-color = f4b840
+cursor-style = underline
+cursor-style-blink = true
+
+# Selection
+selection-background = 5a74ae
+selection-foreground = 152031
+
+# Normal colors - EXACTLY like Alacritty
+palette = 0=#223147
+palette = 1=#ff6b6b
+palette = 2=#5a74ae
+palette = 3=#f4b840
+palette = 4=#246fc2
+palette = 5=#9a7697
+palette = 6=#5a74ae
+palette = 7=#e8e6e3
+
+# Bright colors - EXACTLY like Alacritty
+palette = 8=#2a3a52
+palette = 9=#ff8787
+palette = 10=#7a94ce
+palette = 11=#ffc840
+palette = 12=#4691e2
+palette = 13=#ba96b7
+palette = 14=#7a94ce
+palette = 15=#ffffff
+
+# Window decorations
+window-decoration = true
+window-theme = dark
+gtk-titlebar = false
+
+# Mouse - Match Alacritty behavior
+mouse-hide-while-typing = true
+clipboard-read = allow
+clipboard-write = allow
+
+# Misc
+title = "Ghostty @ Twilight Cat"
+unfocused-split-opacity = 0.78
+resize-overlay = never
+
+# Match Alacritty's TERM
+term = xterm-256color
